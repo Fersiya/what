@@ -13,10 +13,18 @@ discord-launcher restart                перезапуск
 discord-launcher kill                   закрыть все процессы Discord
 discord-launcher clean                  очистить кэш (Discord должен быть закрыт)
 discord-launcher info                   где Discord и сколько занимает кэш
-discord-launcher shortcut               ярлык с иконкой на рабочем столе
-discord-launcher autostart-on|off       автозапуск с задержкой 20 с, свёрнутым
+discord-launcher tray                   иконка в трее с меню (резидентный режим)
+discord-launcher tray --launch          то же + сразу запустить Discord
+discord-launcher shortcut               ярлык «запустить Discord» с иконкой
+discord-launcher shortcut --tray        ярлык «трей + Discord»
+discord-launcher autostart-on|off       автозапуск трея с Windows (Discord стартует свёрнутым через 20 с)
 discord-launcher --channel DiscordCanary run
 ```
+
+## Трей
+Меню: статус Discord (обновляется каждые 3 с), запуск, перезапуск, закрытие,
+очистка кэша, переключатель автозапуска, выход. Двойной клик по иконке запускает Discord.
+Второй экземпляр трея не открывается.
 
 ## Что ускоряет
 - на время старта (~40 с) повышает приоритет процессов Discord, потом возвращает обычный;
